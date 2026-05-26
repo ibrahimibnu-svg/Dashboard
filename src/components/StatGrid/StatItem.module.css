@@ -1,0 +1,55 @@
+.statItem {
+  background: rgba(30, 58, 95, 0.05);
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.statItem:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.label {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0 0 0.25rem;
+  font-weight: 500;
+}
+
+.value {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1e3a5f;
+  margin: 0;
+}
+
+.unit {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #888;
+  margin-left: 2px;
+}
+
+@media (max-width: 768px) {
+  .statItem {
+    padding: 1rem;
+  }
+
+  .icon {
+    font-size: 1.5rem;
+  }
+
+  .value {
+    font-size: 1.25rem;
+  }
+}
